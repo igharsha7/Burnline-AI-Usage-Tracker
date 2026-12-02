@@ -3,6 +3,18 @@
   <channel>
     <title>Burnline</title>
     <item>
+      <title>Burnline 0.1.2-nightly.20261202</title>
+      <pubDate>Wed, 02 Dec 2026 07:18:01 +0000</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>0.1.2-nightly.20261202</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>nightly</sparkle:channel>
+      <sparkle:fullReleaseNotesLink>https://github.com/igharsha7/Burnline-AI-Usage-Tracker/releases/tag/nightly-build</sparkle:fullReleaseNotesLink>
+      <description>&lt;h3&gt;Changes&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;Show a short tour of the app at the top of the README&lt;/li&gt;&lt;li&gt;Show the Product Hunt badge in the README&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/igharsha7/Burnline-AI-Usage-Tracker/releases/download/nightly-build/Burnline-0.1.2-nightly.20261202.dmg" length="13969664" type="application/octet-stream" sparkle:edSignature="uZF1ygkOwRoIRv7kLQ780odqt2TEcw7fP+1SFe8n47N6e0dKqhLR1j0QHKG2K3foMdYv8/2D5vW9bG5zd0J+CQ==" />
+    </item>
+    <item>
       <title>Burnline 0.1.2</title>
       <pubDate>Sat, 14 Nov 2026 06:31:56 +0000</pubDate>
       <sparkle:version>10</sparkle:version>
@@ -13,18 +25,6 @@
 &lt;ul&gt;&lt;li&gt;Stop asking about Claude Code&amp;#x27;s login every few hours by @igharsha7 in https://github.com/igharsha7/Burnline-AI-Usage-Tracker/pull/23&lt;/li&gt;&lt;li&gt;Set the version to 0.1.2 by @igharsha7 in https://github.com/igharsha7/Burnline-AI-Usage-Tracker/pull/24&lt;/li&gt;&lt;li&gt;Release v0.1.2 by @igharsha7 in https://github.com/igharsha7/Burnline-AI-Usage-Tracker/pull/26&lt;/li&gt;&lt;/ul&gt;
 &lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: https://github.com/igharsha7/Burnline-AI-Usage-Tracker/compare/v0.1.1...v0.1.2&lt;/p&gt;</description>
       <enclosure url="https://github.com/igharsha7/Burnline-AI-Usage-Tracker/releases/download/v0.1.2/Burnline-0.1.2.dmg" length="13006288" type="application/octet-stream" sparkle:edSignature="qm1KoAbgYZp2QtIYWsAZjCJE0UIy6HNWLWXOQVq9e1eqN/NMlJ/wjpCO8JWQXPfe4kEu/GUjgMpNnlBsT73vBA==" />
-    </item>
-    <item>
-      <title>Burnline 0.1.2-nightly.20261114</title>
-      <pubDate>Sat, 14 Nov 2026 06:15:10 +0000</pubDate>
-      <sparkle:version>9</sparkle:version>
-      <sparkle:shortVersionString>0.1.2-nightly.20261114</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:channel>nightly</sparkle:channel>
-      <sparkle:fullReleaseNotesLink>https://github.com/igharsha7/Burnline-AI-Usage-Tracker/releases/tag/nightly-build</sparkle:fullReleaseNotesLink>
-      <description>&lt;h3&gt;Changes&lt;/h3&gt;
-&lt;ul&gt;&lt;li&gt;Set the version to 0.1.2&lt;/li&gt;&lt;li&gt;Stop asking about Claude Code&amp;#x27;s login on Burnline&amp;#x27;s own schedule&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/igharsha7/Burnline-AI-Usage-Tracker/releases/download/nightly-build/Burnline-0.1.2-nightly.20261114.dmg" length="13969655" type="application/octet-stream" sparkle:edSignature="r6qI7qijNNHqeCTLujGdV+aB2hSbgps+AOm57vIPAUv3LgopisX8eCjv7K1TgmpOhZsdZlOo2iwIl75Ic/6aDQ==" />
     </item>
     <item>
       <title>Burnline 0.1.1</title>
