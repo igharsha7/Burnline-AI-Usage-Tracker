@@ -11,12 +11,25 @@
 </p>
 
 <p align="center">
+  <img src="docs/images/tour.gif" width="800" alt="A tour of Burnline: a month of cost by provider, Claude's limits with a warning that the 5-hour window runs out early, the activity heatmap and streak, and a new medal">
+</p>
+
+<p align="center">
   <a href="https://github.com/igharsha7/Burnline-AI-Usage-Tracker/releases/latest"><img src="https://img.shields.io/github/v/release/igharsha7/Burnline-AI-Usage-Tracker?label=release&color=FF8A4C" alt="Latest release"></a>
   <a href="https://github.com/igharsha7/Burnline-AI-Usage-Tracker/actions/workflows/ci.yml"><img src="https://github.com/igharsha7/Burnline-AI-Usage-Tracker/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0-orange" alt="License: AGPL-3.0"></a>
   <img src="https://img.shields.io/badge/macOS-14%2B-lightgrey?logo=apple" alt="macOS 14 or later">
   <img src="https://img.shields.io/badge/Swift-6-F05138?logo=swift&logoColor=white" alt="Swift 6">
   <img src="https://img.shields.io/badge/telemetry-none-brightgreen" alt="No telemetry">
+</p>
+
+<p align="center">
+  <a href="https://www.producthunt.com/products/burnline?embed=true&utm_source=badge-featured&utm_medium=badge&utm_campaign=badge-burnline">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1318849&theme=dark">
+      <img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1318849&theme=light" width="250" height="54" alt="Burnline on Product Hunt">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
