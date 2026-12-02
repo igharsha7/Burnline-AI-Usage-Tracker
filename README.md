@@ -11,6 +11,10 @@
 </p>
 
 <p align="center">
+  <img src="docs/images/tour.gif" width="800" alt="A tour of Burnline: a month of cost by provider, Claude's limits with a warning that the 5-hour window runs out early, the activity heatmap and streak, and a new medal">
+</p>
+
+<p align="center">
   <a href="https://github.com/igharsha7/Burnline-AI-Usage-Tracker/releases/latest"><img src="https://img.shields.io/github/v/release/igharsha7/Burnline-AI-Usage-Tracker?label=release&color=FF8A4C" alt="Latest release"></a>
   <a href="https://github.com/igharsha7/Burnline-AI-Usage-Tracker/actions/workflows/ci.yml"><img src="https://github.com/igharsha7/Burnline-AI-Usage-Tracker/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0-orange" alt="License: AGPL-3.0"></a>
