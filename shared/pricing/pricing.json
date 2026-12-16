@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-11T20:58:00Z",
+ "generatedAt": "2026-12-16T00:26:52Z",
  "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
  "versions": [
   {
@@ -3033,6 +3033,64 @@
   },
   {
    "provider": "codex",
+   "model": "gpt-6-luna-healthcare",
+   "validFrom": "1970-01-01T00:00:00Z",
+   "tier": "priority",
+   "source": "litellm",
+   "confidence": "exact",
+   "perMillion": {
+    "input": "0.2",
+    "output": "1",
+    "cachedInput": "0.02",
+    "cacheWrite": "0.25"
+   }
+  },
+  {
+   "provider": "codex",
+   "model": "gpt-6-luna-healthcare",
+   "validFrom": "1970-01-01T00:00:00Z",
+   "tier": "priority",
+   "abovePromptTokens": 272000,
+   "source": "litellm",
+   "confidence": "exact",
+   "perMillion": {
+    "input": "0.4",
+    "output": "1.5",
+    "cachedInput": "0.04",
+    "cacheWrite": "0.5"
+   }
+  },
+  {
+   "provider": "codex",
+   "model": "gpt-6-luna-healthcare",
+   "validFrom": "1970-01-01T00:00:00Z",
+   "tier": "standard",
+   "source": "litellm",
+   "confidence": "exact",
+   "perMillion": {
+    "input": "0.1",
+    "output": "0.5",
+    "cachedInput": "0.01",
+    "cacheWrite": "0.125"
+   }
+  },
+  {
+   "provider": "codex",
+   "model": "gpt-6-luna-healthcare",
+   "validFrom": "1970-01-01T00:00:00Z",
+   "tier": "standard",
+   "abovePromptTokens": 272000,
+   "source": "litellm",
+   "confidence": "exact",
+   "perMillion": {
+    "input": "0.2",
+    "output": "0.75",
+    "cachedInput": "0.02",
+    "cacheWrite": "0.25"
+   }
+  },
+  {
+   "provider": "codex",
    "model": "gpt-6-rosalind",
    "validFrom": "1970-01-01T00:00:00Z",
    "tier": "standard",
@@ -3449,6 +3507,64 @@
   },
   {
    "provider": "codex",
+   "model": "gpt-6.1-terra-healthcare",
+   "validFrom": "1970-01-01T00:00:00Z",
+   "tier": "priority",
+   "source": "litellm",
+   "confidence": "exact",
+   "perMillion": {
+    "input": "2",
+    "output": "10",
+    "cachedInput": "0.1",
+    "cacheWrite": "2.5"
+   }
+  },
+  {
+   "provider": "codex",
+   "model": "gpt-6.1-terra-healthcare",
+   "validFrom": "1970-01-01T00:00:00Z",
+   "tier": "priority",
+   "abovePromptTokens": 272000,
+   "source": "litellm",
+   "confidence": "exact",
+   "perMillion": {
+    "input": "4",
+    "output": "15",
+    "cachedInput": "0.2",
+    "cacheWrite": "5"
+   }
+  },
+  {
+   "provider": "codex",
+   "model": "gpt-6.1-terra-healthcare",
+   "validFrom": "1970-01-01T00:00:00Z",
+   "tier": "standard",
+   "source": "litellm",
+   "confidence": "exact",
+   "perMillion": {
+    "input": "1",
+    "output": "5",
+    "cachedInput": "0.05",
+    "cacheWrite": "1.25"
+   }
+  },
+  {
+   "provider": "codex",
+   "model": "gpt-6.1-terra-healthcare",
+   "validFrom": "1970-01-01T00:00:00Z",
+   "tier": "standard",
+   "abovePromptTokens": 272000,
+   "source": "litellm",
+   "confidence": "exact",
+   "perMillion": {
+    "input": "2",
+    "output": "7.5",
+    "cachedInput": "0.1",
+    "cacheWrite": "2.5"
+   }
+  },
+  {
+   "provider": "codex",
    "model": "gpt-6.2-astra",
    "validFrom": "1970-01-01T00:00:00Z",
    "tier": "priority",
@@ -3812,6 +3928,64 @@
   {
    "provider": "codex",
    "model": "gpt-6.3-astra",
+   "validFrom": "1970-01-01T00:00:00Z",
+   "tier": "standard",
+   "abovePromptTokens": 272000,
+   "source": "litellm",
+   "confidence": "exact",
+   "perMillion": {
+    "input": "16",
+    "output": "60",
+    "cachedInput": "0.8",
+    "cacheWrite": "20"
+   }
+  },
+  {
+   "provider": "codex",
+   "model": "gpt-6.3-astra-healthcare",
+   "validFrom": "1970-01-01T00:00:00Z",
+   "tier": "priority",
+   "source": "litellm",
+   "confidence": "exact",
+   "perMillion": {
+    "input": "16",
+    "output": "80",
+    "cachedInput": "0.8",
+    "cacheWrite": "20"
+   }
+  },
+  {
+   "provider": "codex",
+   "model": "gpt-6.3-astra-healthcare",
+   "validFrom": "1970-01-01T00:00:00Z",
+   "tier": "priority",
+   "abovePromptTokens": 272000,
+   "source": "litellm",
+   "confidence": "exact",
+   "perMillion": {
+    "input": "32",
+    "output": "120",
+    "cachedInput": "1.6",
+    "cacheWrite": "40"
+   }
+  },
+  {
+   "provider": "codex",
+   "model": "gpt-6.3-astra-healthcare",
+   "validFrom": "1970-01-01T00:00:00Z",
+   "tier": "standard",
+   "source": "litellm",
+   "confidence": "exact",
+   "perMillion": {
+    "input": "8",
+    "output": "40",
+    "cachedInput": "0.4",
+    "cacheWrite": "10"
+   }
+  },
+  {
+   "provider": "codex",
+   "model": "gpt-6.3-astra-healthcare",
    "validFrom": "1970-01-01T00:00:00Z",
    "tier": "standard",
    "abovePromptTokens": 272000,
